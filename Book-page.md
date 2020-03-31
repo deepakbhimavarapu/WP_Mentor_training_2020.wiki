@@ -8,7 +8,7 @@
 * GET method
 * GET - render the page with book information by querying the database by isbn number
 
-### 
+### Functionality 
 * book_details() is the function which implements GET method.
 * The route for the function is /books?isbn=ISBN.
 * Querying the database for book details like author, title and year.
