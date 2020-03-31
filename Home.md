@@ -1,7 +1,7 @@
 Welcome to the WP_Mentor_training_2020 wiki!
 
-
-Getting Started section of the Harvard CS50 Project 1
+### Overview
+In this project, we have build a book review website. Users will be able to register for your website and then log in using their username and password. Once they log in, they will be able to search for books. You’ll also use a third-party API by Goodreads, another book review website. Finally, users will be able to query for book details.
 
 The requirements to complete the project are mentioned below:
 
