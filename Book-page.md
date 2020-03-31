@@ -9,7 +9,7 @@
 * GET - render the page with book information by querying the database by isbn number
 
 ### Functionality 
-* book_details() is the function which implements GET method.
+* [book_details](https://github.com/deepakbhimavarapu/WP_Mentor_training_2020/blob/a1da6d33d9a757232db2fd9c0bfe8b555e921947/WP/Project%201/Test/project1/application.py#L124)() is the function which implements GET method.
 * The route for the function is /books?isbn=ISBN.
 * Querying the database for book details like author, title and year.
 * Rendering these details to book_detail.html page by passing book as a parameter using jinja templates
