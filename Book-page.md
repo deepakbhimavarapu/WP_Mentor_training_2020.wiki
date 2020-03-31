@@ -18,4 +18,4 @@ The [unittest](https://docs.python.org/3/library/unittest.html) testing framewor
 To achieve this, the unit test supports some important concepts in an object-oriented way:
 
 1. test_valid_bookdetails(), this function tests the functionality by passing correct arguments like isbn to the application and validates the application
-1. test_invalid_bookdetails(), this function tests the functionality by passing correct arguments to the application like an invalid isbn and validates the application
+1. test_invalid_bookdetails(), this function tests the functionality by passing incorrect arguments to the application like an invalid isbn and validates the application
