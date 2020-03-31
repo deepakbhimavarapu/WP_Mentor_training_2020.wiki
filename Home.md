@@ -9,7 +9,7 @@ The requirements to complete the project are mentioned below:
 1. [Search](https://github.com/deepakbhimavarapu/WP_Mentor_training_2020/wiki/Search)
 1. [Book page](https://github.com/deepakbhimavarapu/WP_Mentor_training_2020/wiki/Book-page)
 
-###
+### Environment
 1. Python Flask
 1. PostgreSQL
 1. Goodreads API
