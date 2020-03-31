@@ -1,14 +1,15 @@
 ### Design
-1. To start with the search option for the user, after he logs in. We want to provide him a search option with the selected drop-down with options like isbn, title, author and year and textbox to enter the string he wants to search with. 
-1. From the above-selected option, the search will look up from the database based on the drop-down option selected.
-1. After the search is successful (If the search matches with any of the books in the database), below it, a list of books is displayed with isbn values.
-1. If the search string doesn't matchbooks in the database, we will redirect to page/send a message with no matches found.
+1. After user logs in it redirects to index method as GET request with URI "/". 
+1. We want to provide user a search option with the selected drop-down with options like ISBN, title, author and year and textbox to enter the string he wants to search with and submit button. After submitting all the required details, the index() method should be called with URI "/" as a POST request.
+1. After redirecting to URI "/", From the above-selected option, the search will look up from the database based on the drop-down option selected.
+1. After the search is successful (If the search matches with any of the books in the database), below it, a list of books is displayed with ISBN values with hyperlinks of format "/books/ISBN = isbn_number".
+1. If the search string doesn't matchbooks in the database, we will redirect to page to "/" with a message "No results found for your search".
 
 ### Steps to implement the Search
 * API route: /
 * GET and POST methods
 * GET - render the page with a search option for the user, no books displayed in it.
-* POST - do the search with text provided by the user. (perform the DB operation here, using LIKE) Books will be displayed based on the search string
+* POST - do the search with text provided by the user. (perform the DB operation here, using LIKE) Books will be displayed based on the search string.
 
 
 ### Testing
