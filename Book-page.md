@@ -4,7 +4,15 @@
 1. From the book isbn, we will have an API call to Goodreads which has the information about the reviews, feedback of the book.
 
 ### Steps to implement the Book Page
+* API route: /books, it takes a parameter isbn
+* GET method
+* GET - render the page with book information by querying the database by isbn number
 
+### 
+* book_details() is the function which implements GET method.
+* The route for the function is /books?isbn=ISBN.
+* Querying the database for book details like author, title and year.
+* Rendering these details to book_detail.html page by passing book as a parameter using jinja templates
 
 ### Testing
 The [unittest](https://docs.python.org/3/library/unittest.html) testing framework was originally inspired by JUnit and has a similar flavor as major unit testing frameworks in other languages. It supports test automation, sharing of setup and shutdown code for tests, aggregation of tests into collections, and independence of the tests from the reporting framework.
