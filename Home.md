@@ -17,8 +17,8 @@ The requirements to complete the project are mentioned below:
 ### Testing
 We have used [unittest](https://docs.python.org/3/library/unittest.html), [coverage](https://pypi.org/project/coverage/) python modules to test the application.
 
-– unittest – built-in python module for developing unit tests
-– Coverage – seeing the code coverage of your unit tests
+* unittest – built-in python module for developing unit tests
+* Coverage – seeing the code coverage of your unit tests
 
 We’ve found that unit tests are critical to testing out any software module that we write. Writing unit tests should be an efficient process that can be greatly simplified by setting up a proper infrastructure.
 
