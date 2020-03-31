@@ -1,18 +1,16 @@
 ### Design
-1. This task is an extension of the previous task. After the search results are populated in the table-wise.
-1. If the users select any book with isbn number displayed in the table, it will redirect to a new page that has details of books like isbn, title, author and year of the book.
-1. From the book isbn, we will have an API call to Goodreads which has the information about the reviews, feedback of the book.
+1. This task is an extension of the previous task. After the search results are populated in the table-wise. ISBN column of the table will have hyperlinks in format "/books?ISBN=isbn_no".
+1. If the users select any book with ISBN number displayed in the table, it will redirect to a new page that has details of books like ISBN, title, author and year of the book.
 
 ### Steps to implement the Book Page
-* API route: /books, it takes a parameter isbn
+* API route: /books, it takes a parameter ISBN
 * GET method
-* GET - render the page with book information by querying the database by isbn number
+* GET - render the page with book information by querying the database by ISBN number
 
 ### Functionality 
-* [book_details](https://github.com/deepakbhimavarapu/WP_Mentor_training_2020/blob/a1da6d33d9a757232db2fd9c0bfe8b555e921947/WP/Project%201/Test/project1/application.py#L124)() is the function which implements GET method.
-* The route for the function is /books?isbn=ISBN.
-* Querying the database for book details like author, title and year.
-* Rendering these details to book_detail.html page by passing book as a parameter using jinja templates
+* The route for the function is /books?isbn=ISBN and it redirects to book_details() with URI "/books".
+* In book_details() Query the database for book details like author, title, year and reviews based on the ISBN parameter in the URL.
+* Rendering these details to book_detail.html page bypassing book as a parameter using jinja templates
 
 ### Testing
 The [unittest](https://docs.python.org/3/library/unittest.html) testing framework was originally inspired by JUnit and has a similar flavor as major unit testing frameworks in other languages. It supports test automation, sharing of setup and shutdown code for tests, aggregation of tests into collections, and independence of the tests from the reporting framework.
