@@ -1,0 +1,9 @@
+Welcome to the WP_Mentor_training_2020 wiki!
+
+
+Getting Started section of the Harvard CS50 Project 1
+
+The requirements to complete the project are mentioned below:
+
+1. [Search](https://github.com/LaxmiNarayanaMurthyVemuri/WPTasks/wiki/Search)
+1. [Book page](https://github.com/LaxmiNarayanaMurthyVemuri/WPTasks/wiki/Book-page)
